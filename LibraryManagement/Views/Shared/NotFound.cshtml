@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Resource Not Found";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-3 text-danger">Resource Not Found</h1>
+    <p class="fs-4">@TempData["ErrorMessage"]</p>
+    <a asp-controller="Books" asp-action="Index" class="btn btn-primary">Back to Book List</a>
+</div>

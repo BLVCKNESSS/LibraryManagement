@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Error";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-4 text-danger">An error occurred</h1>
+    <p class="fs-5">@TempData["ErrorMessage"]</p>
+    <a asp-controller="Books" asp-action="Index" class="btn btn-primary">Back to Book List</a>
+</div>

@@ -1,0 +1,30 @@
+﻿@model LibraryManagement.Models.Book
+@{
+    ViewData["Title"] = "Book Details";
+}
+
+<div class="card shadow-sm">
+    <div class="card-header bg-primary text-white">
+        <h3 class="mb-0">@Model.Title</h3>
+    </div>
+    <div class="card-body">
+        <p><strong>Author:</strong> @Model.Author</p>
+        <p><strong>ISBN:</strong> @Model.ISBN</p>
+        <p><strong>Published Date:</strong> @Model.PublishedDate.ToString("yyyy-MM-dd")</p>
+        <p>
+            <strong>Availability:</strong>
+            @if (Model.IsAvailable)
+            {
+                <span class="badge bg-success">Available</span>
+            }
+            else
+            {
+                <span class="badge bg-danger">Borrowed</span>
+            }
+        </p>
+    </div>
+    <div class="card-footer">
+        <a asp-action="Edit" asp-route-id="@Model.BookId" class="btn btn-warning">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
